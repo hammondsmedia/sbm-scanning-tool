@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "SBM Scanning Tool",
+    "slug": "sbm-scanning-tool",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "sbmtool",
+    "userInterfaceStyle": "automatic",
+    "plugins": [
+      "expo-router",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow $(PRODUCT_NAME) to access your camera to scan business signs."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow $(PRODUCT_NAME) to access your photo library."
+        }
+      ],
+      "expo-secure-store"
+    ],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.sbm.scanningtool"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#2563EB"
+      },
+      "package": "com.sbm.scanningtool"
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
